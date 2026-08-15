@@ -1,0 +1,14 @@
+model_list:
+  - model_name: local-coder
+    litellm_params:
+      model: openai/local-coder
+      api_base: http://llama:8080/v1
+      api_key: local-no-key
+__OPENAI_BLOCK____ANTHROPIC_BLOCK__
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+
+litellm_settings:
+  request_timeout: 300
+  drop_params: true

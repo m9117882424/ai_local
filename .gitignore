@@ -1,0 +1,10 @@
+.env
+config/litellm/config.generated.yaml
+models/*
+!models/.gitkeep
+workspaces/*
+!workspaces/.gitkeep
+*.log
+__pycache__/
+.pytest_cache/
+.venv/

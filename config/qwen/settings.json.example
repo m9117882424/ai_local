@@ -1,0 +1,28 @@
+{
+  "modelProviders": {
+    "openai": {
+      "protocol": "openai",
+      "models": [
+        {
+          "id": "local-coder",
+          "name": "Fleet AI Gateway",
+          "baseUrl": "http://127.0.0.1:4000/v1",
+          "envKey": "FLEET_AI_KEY"
+        }
+      ]
+    }
+  },
+  "mcpServers": {
+    "fleet-ai": {
+      "httpUrl": "http://127.0.0.1:8000/mcp"
+    }
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    }
+  },
+  "model": {
+    "name": "local-coder"
+  }
+}
