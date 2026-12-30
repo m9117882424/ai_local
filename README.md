@@ -232,3 +232,5 @@ make down
 6. Run the same task through local/OpenAI/Claude routes and record quality, time and cost.
 
 Detailed criteria are in `docs/ACCEPTANCE_TESTS.md`.
+
+[Документация проекта · 10 разделов](docs/README.md)
