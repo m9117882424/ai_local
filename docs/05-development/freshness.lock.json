@@ -1,0 +1,33 @@
+{
+  "api": {
+    "files": {
+      "docs/03-api/README.md": "fb37eef7f8e8358eb0c2cfc25f07ca336724cd92f91a5f19fed5c7d1e4d52cab",
+      "docs/INTEGRATIONS.md": "d6e5082a0968b80ea2ab62b05e1caa8262027316f6310c7db44e28fb1b22b6ef",
+      "services/orchestrator/app/main.py": "614cc51917d252683504ce4aa289cf96d7dc0c46e8932612879c606adc805f33"
+    },
+    "reason": "Исходная сверка по services/orchestrator/app/main.py. У оркестратора сверяйте `GET /health`, `GET /v1/models` и `POST /v1/chat`."
+  },
+  "guides": {
+    "files": {
+      "docs/06-user-guides/README.md": "8d90cdad2ad12e725832ee596f1e3cc79e0ebd5a638b7fb76f2d49f3d45e6a3e",
+      "docs/ACCEPTANCE_TESTS.md": "3e97647b1779678d79856b1817286be000ca1ec7e6cce0198fb763266eb01049",
+      "services/mcp-hub/app/adapters/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "services/mcp-hub/app/adapters/arvento.py": "c0499fde26f2352d9bfab73373024f2223a14b93b2d39ac93141aecca2a593cf",
+      "services/mcp-hub/app/adapters/fuel.py": "e3d3b963aa8384b4051949886c35482b2fbd50957a689b50dd0f76ef571a89c6",
+      "services/mcp-hub/app/adapters/google_maps.py": "f14bd43ef231e937603140050461c4e12f10ace10c5fd00b17f3eb7346cb3c1c",
+      "services/mcp-hub/app/adapters/wialon.py": "2362cf392d9ce33a0389e1f9a8e89ff01ffc40df4ccd22ba32757caf14b6921e",
+      "services/mcp-hub/app/server.py": "9acfe34a22bf42932d3a947b32b4ab22851af8b19873c471ecd808d5b2a43c0c"
+    },
+    "reason": "Исходная сверка по services/mcp-hub/app/server.py. Начните с `system_capabilities`. Для просмотра списка объектов предусмотрен `wialon_list_units`, для отдельного объекта — `wialon_get_unit`."
+  },
+  "ops": {
+    "files": {
+      "DEPLOYMENT_CHECKLIST.md": "2a9cd2bd9b603b1f47f1e9efb035ee3af3f2e36fa4eb1eeb5e765e3d8b4eca89",
+      "Makefile": "00766dfa3b57591379bab0a462d714c62566a8aa4b3c9828a69dd33c641cc58a",
+      "docs/04-operations/README.md": "fd9a955ca9542c9326093766009decb9687966661f1ee5cd91982b06f4efe115",
+      "scripts/preflight.sh": "37e80ea1dc8bdba980c8f3b1d08b08b1151330dd34fae9a978e0ca0abdbd0674",
+      "scripts/validate-package.sh": "a5631362e09745a1a2f6972ae42a7b77f171a9bf3f4bf67b184fa36b7f401adc"
+    },
+    "reason": "Исходная сверка по Makefile. Для проверки комплекта используйте `make validate`. Готовность узла проверяется отдельно через `make preflight`."
+  }
+}

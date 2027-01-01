@@ -7,3 +7,7 @@
 ## Проверить по исходникам
 
 - [DEPLOYMENT_CHECKLIST.md](../../DEPLOYMENT_CHECKLIST.md)
+
+<!-- tsm:facts:start -->
+Для проверки комплекта используйте `make validate`. Готовность узла проверяется отдельно через `make preflight`.
+<!-- tsm:facts:end -->
