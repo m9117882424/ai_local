@@ -21,3 +21,7 @@
 - [knowledge/notifications/README.md](../../knowledge/notifications/README.md)
 - [knowledge/traccar/API_NOTES.md](../../knowledge/traccar/API_NOTES.md)
 - [knowledge/wialon/API_NOTES.md](../../knowledge/wialon/API_NOTES.md)
+
+<!-- tsm:facts:start -->
+У оркестратора сверяйте `GET /health`, `GET /v1/models` и `POST /v1/chat`.
+<!-- tsm:facts:end -->

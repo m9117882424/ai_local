@@ -7,3 +7,7 @@
 ## Проверить по исходникам
 
 - [docs/INTEGRATIONS.md](../INTEGRATIONS.md)
+
+<!-- tsm:facts:start -->
+Начните с `system_capabilities`. Для просмотра списка объектов предусмотрен `wialon_list_units`, для отдельного объекта — `wialon_get_unit`.
+<!-- tsm:facts:end -->
